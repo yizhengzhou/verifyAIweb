@@ -97,8 +97,8 @@
       "citation": "—Whitty, M. T., & Buchanan, T. (2016). The online dating romance scam."
     },
     "value3": {
-      "title": "100% Confirmation Rate",
-      "description": "Current AI-generated image detection technology still has uncertainties and cannot achieve complete confirmation, thus lacking the effect of 'awakening' victims. We use pHash image fingerprint technology to achieve 100% verification."
+      "title": "Transparent, Verifiable Evidence",
+      "description": "Probabilistic AI-image detectors still carry uncertainty and rarely provide conclusive proof. Instead, VerifyAI pairs free on-device EXIF & C2PA checks with 5-source public web reverse image search—giving you direct webpage links you can inspect yourself."
     },
     "value4": {
       "title": "The Only Resource in Isolation",
@@ -154,7 +154,7 @@
       },
       {
         "question": "How much does VerifyAI cost?",
-        "answer": "VerifyAI has no subscriptions — it uses a one-time purchase model. You start with a few complimentary searches. After that, purchase packs of 1, 3, or 10 searches. Each search runs across all 4 search engines simultaneously."
+        "answer": "VerifyAI has no subscriptions—it uses native Apple one-time credit packs. On-device pre-checks (EXIF & C2PA) and the full sample report are free. When you want a deep search, purchase packs of 1, 3, or 10 credits. Each search queries all 5 public sources in parallel (Google Cloud Vision, Google Lens, Bing, Yandex, and Shutterstock), with automatic credit refund if all engines fail."
       },
       {
         "question": "How long does a search take?",

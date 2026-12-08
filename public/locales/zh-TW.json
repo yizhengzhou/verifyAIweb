@@ -97,8 +97,8 @@
       "citation": "——Whitty, M. T., & Buchanan, T. (2016). The online dating romance scam."
     },
     "value3": {
-      "title": "百分之百確認度",
-      "description": "目前 AI 生圖辨識，技術上依然有許多不確定性無法達到完全確認，因此不具有「叫醒」當事人的效果，我們用 pHash 圖像指紋技術能得到百分之百的確證。"
+      "title": "透明可查證的來源證據",
+      "description": "單靠 AI 生圖機率猜測仍有不確定性，難以令人信服；我們改以本機免費 EXIF／C2PA 憑證檢查搭配 5 大公開來源反向搜圖，直接附上原始網頁連結讓你親眼核實照片出處。"
     },
     "value4": {
       "title": "孤立狀態唯一寄託",
@@ -154,7 +154,7 @@
       },
       {
         "question": "VerifyAI 如何收費？",
-        "answer": "VerifyAI 沒有訂閱制，採用一次性購買模式。開始時附贈少量搜尋次數，用完後可購買 1 次、3 次或 10 次搜尋包。每次搜尋同時使用全部 4 個搜尋引擎。"
+        "answer": "VerifyAI 沒有訂閱制，採用 Apple 原生一次性點數購買。本機預檢（EXIF／C2PA）與內建範例報告完全免費；需要深度追查時，可按需求購買 1 次、3 次或 10 次分析包。每次深度搜尋同步查詢全部 5 大公開來源（Google Vision、Google Lens、Bing、Yandex、Shutterstock），若所有引擎皆異常則自動退回點數。"
       },
       {
         "question": "一次搜尋需要多久？",
