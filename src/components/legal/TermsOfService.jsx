@@ -49,6 +49,12 @@ export default function TermsOfService() {
               >
                 日本語
               </button>
+              <button
+                className={`legal-lang-btn ${lang === 'ko' ? 'active' : ''}`}
+                onClick={() => changeLanguage('ko')}
+              >
+                한국어
+              </button>
             </div>
           </nav>
         </div>

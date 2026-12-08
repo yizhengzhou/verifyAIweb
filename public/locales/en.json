@@ -215,116 +215,115 @@
       "hint": "Get VerifyAI updates and online-scam awareness tips. Monthly. Unsubscribe anytime.",
       "placeholder": "Your email",
       "button": "Subscribe",
-      "submitting": "Subscribing\u2026",
+      "submitting": "Subscribing…",
       "success": "Thanks for subscribing! We'll be in touch.",
       "error": "Subscription failed. Please try again or email us."
     },
-    "copyright": "\u00a9 2026 VerifyAI. All rights reserved."
+    "copyright": "© 2026 VerifyAI. All rights reserved."
   },
   "termsOfService": {
     "pageTitle": "Terms of Service",
-    "metaDescription": "VerifyAI Terms of Service - Complete terms and conditions for using the VerifyAI image search service",
+    "metaDescription": "VerifyAI Terms of Service — Rules governing on-device photo pre-checks, 5-source reverse image search, and one-time credit packs.",
     "title": "Terms of Service",
-    "lastUpdated": "Last Updated: April 29, 2026",
+    "lastUpdated": "Last Updated: December 8, 2026",
     "backToHome": "Back to Home",
-    "intro": "Welcome to VerifyAI (\"the Service\" or \"the App\"). These Terms of Service (\"Terms\") govern your use of the VerifyAI mobile application and related services. By using the Service, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please do not use the Service.",
+    "intro": "Welcome to VerifyAI. By downloading, accessing, or using the VerifyAI iOS app or website, you agree to be bound by these Terms of Service.",
     "contactText": "If you have any questions about these Terms of Service, please contact us at:",
     "sections": [
       {
         "title": "Acceptance of Terms",
         "paragraphs": [
-          "By using VerifyAI's services, you acknowledge that you have read, understood, and agree to be bound by these Terms. We may revise these Terms from time to time, and the revised Terms will be effective immediately upon posting. Your continued use of the Service constitutes your agreement to be bound by the revised Terms."
+          "By using VerifyAI, you confirm that you have read, understood, and agree to these Terms. We may revise these Terms periodically; revised Terms take effect upon publication. Continued use of the Service indicates acceptance of the updated Terms."
         ]
       },
       {
         "title": "Service Description",
         "paragraphs": [
-          "VerifyAI is an AI-powered reverse image search application that provides the following services:",
-          "Search results are for reference only and do not constitute legal advice or factual determination."
+          "VerifyAI is a photo source verification tool that combines free on-device inspection with paid public-web reverse image search:",
+          "All reports are provided strictly for informational reference and do not constitute legal advice, forensic certification, or conclusive proof of a person's identity or image authenticity."
         ],
         "items": [
-          "Reverse Image Search: Trace photo origins through multiple search engines (Google, Google Lens, Yandex, Shutterstock, etc.)",
-          "Risk Assessment Reports: Provide risk assessment analysis based on search results",
-          "Photo Verification: Help users determine the authenticity and origin of online photos"
+          "Free On-Device Pre-Check: Local EXIF metadata inspection, screenshot-dimension checks, and C2PA Content Credentials reading directly on your iPhone.",
+          "5-Source Public-Web Reverse Image Search: Queries Google Cloud Vision, Google Lens, Bing Reverse Image Search, Yandex Images, and Shutterstock to surface publicly indexed appearances of an image.",
+          "Public-Web Risk & Context Summary: Summarizes exact matches, visually similar results, commercial stock appearances, and widely indexed public-figure matches without performing facial recognition on private individuals."
         ]
       },
       {
-        "title": "User Eligibility",
+        "title": "Eligibility",
         "paragraphs": [
-          "You must be at least 13 years of age to use this Service. If you are a minor, you should use this Service with the consent of your legal guardian. By using this Service, you represent and warrant that you meet the above eligibility requirements."
+          "You must be at least 13 years old to use VerifyAI. If you are a minor under your local jurisdiction, you must use the Service with the consent of a parent or legal guardian."
         ]
       },
       {
-        "title": "Account and Access",
+        "title": "App Access and Device Responsibility",
         "paragraphs": [
-          "The Service is available for download through the Apple App Store. You need a valid Apple ID to download and use the App. You are responsible for maintaining the security of your account and for all activities that occur through your account."
+          "VerifyAI is distributed through the Apple App Store. You are responsible for maintaining the security of your Apple Account and device, and for all actions taken through your installation of the App."
         ]
       },
       {
         "title": "Acceptable Use Policy",
         "paragraphs": [
-          "When using the Service, you agree not to:"
+          "When using VerifyAI, you agree not to:"
         ],
         "items": [
-          "Use the Service for any illegal purpose or in violation of any applicable laws",
-          "Upload or analyze images containing child sexual abuse material",
-          "Use the Service to stalk, harass, or threaten others",
-          "Attempt to decompile, disassemble, or otherwise reverse engineer the Service's source code",
-          "Circumvent or attempt to circumvent any technical protection measures of the Service",
-          "Use automated tools to mass access or scrape the Service",
-          "Use the Service's search results for purposes of discrimination, defamation, or invasion of privacy"
+          "Use the Service for any unlawful purpose or in violation of applicable laws",
+          "Upload or analyze any illegal, abusive, or exploitative imagery, including child sexual abuse material",
+          "Use the Service to stalk, harass, dox, intimidate, or threaten any individual",
+          "Attempt to reverse-engineer, decompile, or bypass technical safeguards or rate limits",
+          "Use automated scripts or bots to abuse or scrape the Service",
+          "Use search results for unlawful discrimination, defamation, or invasion of privacy"
         ]
       },
       {
         "title": "Intellectual Property",
         "paragraphs": [
-          "VerifyAI and all its content, features, and interfaces are the property of the Company or its licensors, protected by copyright, trademark, and other intellectual property laws. These Terms do not grant you any rights to use the Service's trademarks, logos, or brand names."
+          "VerifyAI and its design, software, copy, and branding are owned by us or our licensors and protected by applicable intellectual property laws. These Terms do not grant you rights to use our trademarks or brand assets."
         ]
       },
       {
-        "title": "Subscriptions and Payments",
+        "title": "One-Time Credit Purchases (No Subscriptions)",
         "paragraphs": [
-          "The Service offers a free version and a Pro subscription. Pro subscriptions are processed through the Apple App Store.",
-          "Subscriptions will automatically renew unless you turn off auto-renewal at least 24 hours before the end of the current subscription period. Subscription management and cancellation should be done through Apple App Store settings. Refund policies are governed by Apple's terms."
+          "On-device pre-checks and the built-in sample report are free. Deep 5-source reverse image searches require one-time consumable analysis credits purchased through the Apple App Store (StoreKit 2). VerifyAI does not use auto-renewing subscriptions.",
+          "One credit is deducted only when an analysis completes. If all search sources fail due to a service outage, your credit is automatically refunded. All billing and refund requests are processed by Apple in accordance with Apple App Store terms."
         ]
       },
       {
         "title": "User Content",
         "paragraphs": [
-          "Images you upload to the Service are used solely to provide search analysis services and are immediately deleted after analysis is complete. We do not store, archive, or back up any images you upload.",
-          "You represent and warrant that you have the legal right to use the images you upload and that your use does not infringe the rights of any third party."
+          "Photos you select for analysis are processed strictly on a use-and-discard basis and deleted immediately after analysis completes or fails. We do not store, archive, or claim ownership over your photos.",
+          "You represent that you have the lawful right to submit any image you analyze and that your use does not infringe third-party rights."
         ]
       },
       {
         "title": "Disclaimer of Warranties",
         "paragraphs": [
-          "The Service is provided on an \"AS IS\" and \"AS AVAILABLE\" basis. We do not guarantee the accuracy, completeness, or timeliness of search results. Search results are for reference only and should not be used as the sole basis for any legal action or personal decision.",
-          "To the maximum extent permitted by law, we expressly disclaim all warranties, whether express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement."
+          "The Service is provided on an \"AS IS\" and \"AS AVAILABLE\" basis. Because public-web search engines cannot index private social media accounts, unpublished photos, or newly generated images, a \"low risk\" or \"no match\" result does not guarantee that a photo is authentic or original.",
+          "To the fullest extent permitted by law, we disclaim all express or implied warranties, including merchantability, fitness for a particular purpose, and non-infringement."
         ]
       },
       {
         "title": "Limitation of Liability",
         "paragraphs": [
-          "To the maximum extent permitted by law, the Company and its affiliates, licensors, or service providers shall not be liable for any indirect, incidental, special, punitive, or consequential damages arising from the use or inability to use the Service.",
-          "Our maximum aggregate liability shall not exceed the total amount you paid to us in the 12 months prior to the date of the claim."
+          "To the fullest extent permitted by law, VerifyAI and its affiliates or service providers shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of or inability to use the Service.",
+          "Our total aggregate liability shall not exceed the total amount you paid to us for analysis credits in the 12 months preceding the claim."
         ]
       },
       {
-        "title": "Service Modifications and Termination",
+        "title": "Service Changes and Termination",
         "paragraphs": [
-          "We reserve the right to modify, suspend, or discontinue the Service (in whole or in part) at any time without notice. We shall not be liable to you or any third party for any modification, suspension, or discontinuation of the Service."
+          "We reserve the right to modify, suspend, or discontinue any part of the Service at any time without liability, including adjusting third-party search providers to maintain service quality."
         ]
       },
       {
         "title": "Governing Law",
         "paragraphs": [
-          "These Terms shall be governed by and construed in accordance with the laws of the Republic of China (Taiwan). Any disputes arising from these Terms shall be subject to the jurisdiction of the Taipei District Court, Taiwan as the court of first instance."
+          "These Terms are governed by the laws of Taiwan (Republic of China). Any dispute arising under these Terms shall be subject to the jurisdiction of the Taipei District Court in Taiwan as the court of first instance."
         ]
       },
       {
         "title": "Contact Information",
         "paragraphs": [
-          "If you have any questions or comments about these Terms of Service, please contact us at:",
+          "If you have any questions regarding these Terms of Service, please contact us:",
           "Email: yizheng@fork.work"
         ]
       }
@@ -332,11 +331,11 @@
   },
   "privacyPolicy": {
     "pageTitle": "Privacy Policy",
-    "metaDescription": "VerifyAI Privacy Policy - Learn how we handle and protect your personal information",
+    "metaDescription": "VerifyAI Privacy Policy — How we protect your photos with use-and-discard processing, native Apple StoreKit 2 purchases, and zero facial recognition.",
     "title": "Privacy Policy",
-    "lastUpdated": "Last Updated: April 29, 2026",
+    "lastUpdated": "Last Updated: December 8, 2026",
     "backToHome": "Back to Home",
-    "intro": "Welcome to VerifyAI (\"the App\"). We are committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our services.",
+    "intro": "Welcome to VerifyAI (\"the App\"). We are committed to protecting your privacy. This Privacy Policy explains how VerifyAI v2.1+ handles your information when you use our on-device pre-check and public-web reverse image search services.",
     "contactText": "If you have any questions about this Privacy Policy, please contact us at:",
     "sections": [
       {
@@ -345,16 +344,15 @@
           {
             "subtitle": "Information You Provide Directly",
             "items": [
-              "Photos or Videos: Images you actively upload for analysis. This is central to our service."
+              "Photos You Select for Analysis: Only the single image you explicitly choose to analyze. Free on-device pre-checks (EXIF metadata inspection, screenshot cues, and C2PA Content Credentials reading) run locally on your iPhone and do not upload your image."
             ]
           },
           {
             "subtitle": "Information We Collect Automatically",
             "items": [
-              "User ID: An anonymous, randomly generated identifier used to manage your purchases and restore them, which is not linked to your real identity.",
-              "Purchases: Your purchase history within the App, used to verify your subscription status and unlock corresponding Pro features.",
-              "Product Interaction: Anonymous usage data, such as button clicks and feature usage, to help us understand how the App is used and improve it.",
-              "Diagnostics: Includes anonymous crash logs and performance data (e.g., launch times, error rates) used to maintain App stability and fix technical issues."
+              "Anonymous User ID: A randomly generated identifier stored on your device to associate and restore your paid analysis credits. It is not linked to your name, email, or real-world identity.",
+              "One-Time Purchases: Your one-time consumable credit purchase records verified with Apple to sync your available analysis balance. VerifyAI does not offer auto-renewing subscriptions.",
+              "Lightweight Operational Diagnostics: Minimal, non-personal technical logs (such as search engine availability and error status codes) used solely to keep the service reliable. We do not use third-party advertising trackers."
             ]
           }
         ]
@@ -362,56 +360,48 @@
       {
         "title": "How We Use Your Information",
         "items": [
-          "Photos or Videos: Solely to provide the core image analysis service. We delete them immediately after analysis.",
-          "User ID and Purchases: To verify your payment status, unlock Pro features, and allow you to restore purchases on new devices or after reinstallation.",
-          "Product Interaction and Diagnostics: To monitor App stability, fix bugs, optimize performance, and understand how to improve the overall user experience."
+          "Photos: Solely to perform public-web reverse image search after your explicit in-app consent. VerifyAI does not perform facial recognition and does not identify private individuals. Temporary image data is deleted immediately after analysis.",
+          "Anonymous User ID and Purchases: To verify your one-time consumable transactions with Apple, maintain your paid analysis credit balance, and automatically refund a credit if all search engines fail.",
+          "Operational Diagnostics: To monitor search reliability and fix technical issues without advertising tracking or cross-app profiling."
         ]
       },
       {
         "title": "Information Sharing and Third-Party Services",
         "paragraphs": [
-          "We do not share your personal information with unrelated third parties. However, to fulfill the App's core functionality, we must transmit your data to the following third-party partners:"
+          "We never sell your personal data or share it for advertising. Only after you explicitly agree in the App's data consent prompt do we transmit the single selected image to the following service providers strictly to complete that analysis:"
         ],
         "items": [
-          "Apple: For processing all in-App Purchases (subscriptions, consumables) and receipt validation. We do not have access to your payment information.",
-          "RevenueCat: We use RevenueCat as our subscription and purchase management platform to help manage in-app purchases, validate receipts, track subscription status, and enable cross-platform purchase restoration.",
-          "Google (Cloud Vision API): Used for face detection and web image matching.",
-          "SerpAPI: Acts as a search proxy, forwarding images to Google Lens and Yandex for reverse image search.",
-          "Shutterstock: Used to confirm if an image originates from its commercial stock photo library.",
-          "ImgBB / tmpfiles.org: We temporarily upload images to these services so that certain analysis engines can access them via a URL.",
-          "Analytics and Diagnostics Services (e.g., Firebase, Sentry): We may share anonymous product interaction and diagnostic data with these services."
+          "Apple (StoreKit 2 & App Store Server API): Processes all one-time consumable in-app purchases and verifies transaction authenticity directly with Apple. We never see your payment card details and do not use third-party billing intermediaries.",
+          "Private Temporary Image Relay (Cloudflare Workers & KV): During analysis, your resized JPEG is stored briefly in private Cloudflare KV behind a single-use, high-entropy random URL (hard 5-minute TTL, marked noindex) so reverse image search engines can inspect it. Our Worker deletes the object immediately upon completion or error. We do not use public image hosts.",
+          "Google Cloud Vision API: Used solely for public-web image matching (no facial recognition or identity profiling).",
+          "SerpAPI & Pay-As-You-Go Backup Search Providers (e.g., DataForSEO / Serpent API): Used to query Google Lens, Bing Reverse Image Search, and Yandex Images.",
+          "Shutterstock API: Used to check whether an image appears in commercial stock photo libraries.",
+          "Cloudflare Workers AI (Text-Only Public-Figure Context): Analyzes only the public webpage titles, URLs, and web entities returned by search engines to flag widely indexed public figures. Zero image bytes are sent to language models, and VerifyAI never uses your photos to train AI models."
         ]
       },
       {
-        "title": "Data Retention",
+        "title": "Data Retention and Deletion (Use-and-Discard)",
         "paragraphs": [
-          "We operate on a \"use-and-discard\" principle. Images you upload are only temporarily stored on our servers for the brief duration of the analysis task. Immediately after the analysis is complete, the original image data is permanently deleted. We never store, archive, or back up any of your original images.",
-          "Anonymous user IDs, purchase records, and diagnostic data may be retained for as long as necessary to maintain App functionality (e.g., purchase restoration) and for service improvement."
+          "VerifyAI operates on a strict \"use-and-discard\" principle. The photo you submit is held temporarily only for the few seconds required to complete your search task. Immediately upon completion or error, the temporary image data is permanently deleted (with an automatic 5-minute hard expiration fail-safe). We never archive, gallery-store, or back up your uploaded photos.",
+          "Anonymous user IDs and verified consumable transaction records are retained only as needed to maintain your credit balance, support purchase restoration, and prevent duplicate redemptions."
         ]
       },
       {
         "title": "Security",
         "paragraphs": [
-          "We implement commercially reasonable technical and administrative measures to protect your information. However, please understand that no internet transmission or electronic storage method is 100% secure, and we cannot guarantee absolute security."
+          "All communications between the App, our Cloudflare Worker backend, and search providers are encrypted via HTTPS/TLS. We apply commercially reasonable technical and administrative safeguards, though no internet transmission can be guaranteed 100% immune to risk."
         ]
       },
       {
         "title": "Children's Privacy",
         "paragraphs": [
-          "This App is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we may have collected information from a child, please contact us immediately, and we will delete the relevant information as soon as possible."
+          "VerifyAI is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided information to us, please contact us so we can delete it promptly."
         ]
       },
       {
         "title": "Changes to This Privacy Policy",
         "paragraphs": [
-          "We may update this Privacy Policy from time to time. We will notify you of any significant changes within the App. We encourage you to review this policy periodically for the latest information."
-        ]
-      },
-      {
-        "title": "Contact Us",
-        "paragraphs": [
-          "If you have any questions about this Privacy Policy, please contact us at:",
-          "Email: yizheng@fork.work"
+          "We may update this Privacy Policy from time to time to reflect service improvements or legal requirements. Significant updates will be reflected by updating the \"Last Updated\" date above and notifying users in the App when appropriate."
         ]
       }
     ]
