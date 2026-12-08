@@ -19,7 +19,7 @@ const DATA = {
       "Bing Reverse Image Search",
       "Yandex Images",
       "Shutterstock Commercial Stock Check",
-      "SightEngine AI-Generated Indicator + C2PA"
+      "On-Device C2PA Content Credentials & EXIF"
     ],
     duration_per_search_seconds: "5-12",
     refund_policy: "Automatic credit refund if all core search engines fail due to upstream outage."
