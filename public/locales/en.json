@@ -16,7 +16,7 @@
     "label": "Deep Reverse Image Search",
     "title": "",
     "subtitle": "",
-    "description": "Reverse trace the source and online history of any photo. VerifyAI searches multiple engines (Google Global Search, Google Lens, Yandex, commercial stock libraries, etc.) to show where the image has appeared and how it is being reused online.",
+    "description": "Start with a free on-device EXIF & C2PA pre-check on your iPhone, then trace where any photo appears online across 5 public sources (Google Cloud Vision, Google Lens, Bing, Yandex, and Shutterstock). Includes a free sample report—pay per check with zero subscriptions.",
     "ctaButton": "Download Free",
     "ctaSecondary": "Learn How It Works"
   },
@@ -56,30 +56,34 @@
     },
     "step2": {
       "number": "02",
-      "title": "Share to VerifyAI",
-      "description": "Long-press the photo or upload directly from your album to VerifyAI"
+      "title": "Free On-Device Check & Search",
+      "description": "Select from Photos or share straight into VerifyAI—inspect EXIF/C2PA and trim screenshot borders for free, then run a 5-source search if needed"
     },
     "step3": {
       "number": "03",
-      "title": "Get Verification Report",
-      "description": "Receive a complete analysis and trace the photo's source"
+      "title": "Review Transparent Source Evidence",
+      "description": "Separates exact matches from visually similar results with direct webpage links, plus top-of-report alerts for public figures and stock libraries"
     }
   },
   "technology": {
-    "label": "Powerful Technology",
-    "title": "Core Engine",
-    "description": "Precise technology ensuring highest accuracy",
+    "label": "v2.1.0 Core Capabilities",
+    "title": "Built for Photo Source Clarity",
+    "description": "Combining free on-device inspection with 5 public web search sources—zero facial recognition, use-and-discard privacy",
     "reverseSearch": {
-      "title": "Reverse Image Search",
-      "description": "Combines multiple search engines for comprehensive coverage, traces photo origins and usage history, checks if social media images are stolen"
+      "title": "5-Source Reverse Image Search",
+      "description": "Queries Google Cloud Vision, Google Lens, Bing Reverse Image Search, Yandex Images, and Shutterstock in parallel to surface publicly indexed appearances."
     },
-    "metadata": {
-      "title": "Metadata Analysis",
-      "description": "Check photo modifications and source information"
+    "localPrecheck": {
+      "title": "Free On-Device Pre-Check (EXIF / C2PA)",
+      "description": "Inspect camera EXIF metadata, editing traces, and C2PA Content Credentials directly on your iPhone with zero upload—plus one-tap border cropping for cleaner searches."
     },
-    "faceMatch": {
-      "title": "Face Matching",
-      "description": "Multi-angle identity consistency verification"
+    "publicFigureAlert": {
+      "title": "Public Figure & Stock Alerts",
+      "description": "Highlights widely indexed public figures or commercial stock portraits right at the top of your report using public webpage context—never private facial recognition."
+    },
+    "privacyCredits": {
+      "title": "One-Time Credits · Use-and-Discard",
+      "description": "Explore a free built-in sample report anytime, pay only when you need with native Apple consumable credits, get automatic outage refunds, and have photos deleted immediately after analysis."
     }
   },
   "mission": {

@@ -16,7 +16,7 @@
     "label": "ディープ逆画像検索",
     "title": "",
     "subtitle": "",
-    "description": "あらゆる写真のソースとオンラインでの使用履歴を逆追跡します。VerifyAI は複数のエンジン（Google グローバル検索、Google レンズ、Yandex、商用ストックライブラリなど）を検索し、画像が表示された場所や、ネット上でどのように再利用されているかを表示します。",
+    "description": "まずはiPhone内で無料のEXIF・C2PA事前チェック。必要に応じて5つの公開ソース（Google Cloud Vision・Google Lens・Bing・Yandex・Shutterstock）で一括逆画像検索し、写真の出所や転載履歴を確認できます。無料サンプルレポート付き・買い切り制（定期課金なし）。",
     "ctaButton": "無料ダウンロード",
     "ctaSecondary": "仕組みを見る"
   },
@@ -56,30 +56,34 @@
     },
     "step2": {
       "number": "02",
-      "title": "VerifyAIに共有",
-      "description": "写真を長押しするか、アルバムからVerifyAIに直接アップロード"
+      "title": "無料の端末内チェック＆検索",
+      "description": "アルバム選択や他アプリからの共有で、EXIF・C2PA確認や余白トリミングを無料実行。必要に応じて5ソース詳細検索へ進めます"
     },
     "step3": {
       "number": "03",
-      "title": "検証レポートを取得",
-      "description": "完全な分析と写真のソース追跡を取得"
+      "title": "出典レポートと著名人通知を確認",
+      "description": "完全一致と視覚的類似を分けて元ページリンクを提示。公開インデックス済みの著名人や商用素材に一致した場合は上部に即時通知します"
     }
   },
   "technology": {
-    "label": "強力な技術",
-    "title": "コアエンジン",
-    "description": "精密な技術で最高の精度を確保",
+    "label": "v2.1.0 コア機能",
+    "title": "写真の出所確認に特化した設計",
+    "description": "無料の端末内チェックと5大公開ソースを統合。顔認識なし・解析後即時削除",
     "reverseSearch": {
-      "title": "逆画像検索",
-      "description": "複数の検索エンジンを組み合わせて包括的にカバーし、写真の起源と使用履歴を追跡し、ソーシャルメディアの画像が盗用されているかどうかを確認"
+      "title": "5大公開ソース同時逆画像検索",
+      "description": "Google Cloud Vision・Google Lens・Bing逆画像検索・Yandex Images・Shutterstock商用ストックを同時に照会し、公開Web上の掲載履歴を追跡します。"
     },
-    "metadata": {
-      "title": "メタデータ分析",
-      "description": "写真の変更とソース情報を確認"
+    "localPrecheck": {
+      "title": "無料の端末内プリチェック（EXIF / C2PA）",
+      "description": "画像を送信せずiPhone内でEXIF撮影情報・編集痕跡・C2PAコンテンツ認証情報を無料確認。スクリーンショットの黒帯トリミングもワンタップで行えます。"
     },
-    "faceMatch": {
-      "title": "顔マッチング",
-      "description": "多角的な身元の一貫性検証"
+    "publicFigureAlert": {
+      "title": "著名人・商用素材の即時アラート",
+      "description": "公開ページ情報から著名人や商用モデル写真への一致を検出するとレポート最上部で通知。一般個人の顔認識は一切行いません。"
+    },
+    "privacyCredits": {
+      "title": "買い切りクレジット・解析後即時削除",
+      "description": "無料のサンプルレポートで事前に体験可能。Apple純正の都度購入（自動更新なし）・全エンジン障害時の自動返還・解析完了後の写真即時削除に対応しています。"
     }
   },
   "mission": {

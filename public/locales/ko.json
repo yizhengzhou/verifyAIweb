@@ -16,7 +16,7 @@
     "label": "심층 역이미지 검색",
     "title": "",
     "subtitle": "",
-    "description": "모든 사진의 출처와 온라인 사용 기록을 역추적합니다. VerifyAI는 여러 엔진(Google 글로벌 검색, Google Lens, Yandex, 상업용 이미지 라이브러리 등)을 검색하여 이미지가 나타난 위치와 인터넷에서 어떻게 재사용되고 있는지 보여줍니다.",
+    "description": "먼저 iPhone에서 무료 기기 내 EXIF·C2PA 사전 점검을 실행하고, 필요할 때 5개 공개 출처(Google Cloud Vision, Google Lens, Bing, Yandex, Shutterstock) 동시 역이미지 검색으로 사진의 원본 출처를 확인하세요. 무료 샘플 리포트 제공 · 정기 결제 없는 일회성 크레딧.",
     "ctaButton": "지금 무료 다운로드",
     "ctaSecondary": "검증 프로세스 알아보기"
   },
@@ -56,30 +56,34 @@
     },
     "step2": {
       "number": "02",
-      "title": "VerifyAI로 공유",
-      "description": "플랫폼에서 사진을 길게 누르거나 휴대폰 앨범에서 VerifyAI 앱으로 직접 업로드"
+      "title": "무료 기기 점검 후 심층 검색",
+      "description": "앨범에서 선택하거나 다른 앱에서 바로 공유해 EXIF·C2PA 점검과 여백 자르기를 무료로 실행한 뒤, 필요 시 5개 출처 검색을 시작하세요"
     },
     "step3": {
       "number": "03",
-      "title": "검증 보고서 획득",
-      "description": "완전한 분석 및 사진 출처 검색 결과 받기"
+      "title": "투명한 출처 및 공인 알림 확인",
+      "description": "정확 일치와 유사 이미지를 구분해 원문 링크를 제공하며, 공개 색인된 공인이나 상업용 스톡 이미지가 감지되면 상단에 바로 안내합니다"
     }
   },
   "technology": {
-    "label": "강력한 기술",
-    "title": "핵심 엔진",
-    "description": "정밀한 기술로 최고의 정확도 보장",
+    "label": "v2.1.0 핵심 기능",
+    "title": "사진 출처 확인에 최적화된 설계",
+    "description": "무료 기기 내 사전 점검과 5개 공개 웹 출처 결합 · 얼굴 인식 미사용 · 분석 직후 즉시 삭제",
     "reverseSearch": {
-      "title": "역이미지 검색",
-      "description": "여러 검색 엔진을 결합하여 포괄적으로 커버하고, 사진 출처 및 사용 이력을 추적하며, 소셜 미디어 이미지가 도용되었는지 확인"
+      "title": "5개 공개 출처 동시 역이미지 검색",
+      "description": "Google Cloud Vision, Google Lens, Bing 역이미지 검색, Yandex Images, Shutterstock 상업용 스톡을 동시에 조회해 공개 웹 등장 이력을 추적합니다."
     },
-    "metadata": {
-      "title": "메타데이터 분석",
-      "description": "사진 수정 여부 및 소스 정보 확인"
+    "localPrecheck": {
+      "title": "무료 기기 내 사전 점검 (EXIF / C2PA)",
+      "description": "사진을 업로드하지 않고 iPhone에서 EXIF 촬영 정보, 편집 흔적, C2PA 콘텐츠 자격 증명을 무료로 확인하며 원탭 여백 자르기로 검색 정확도를 높입니다."
     },
-    "faceMatch": {
-      "title": "얼굴 일치",
-      "description": "다각도 신원 일치 검증"
+    "publicFigureAlert": {
+      "title": "공인 및 스톡 이미지 상단 알림",
+      "description": "공개 웹페이지 맥락에서 널리 알려진 공인이나 상업용 모델 이미지와 일치할 경우 리포트 최상단에 즉시 안내합니다(일반 개인 얼굴 인식 미사용)."
+    },
+    "privacyCredits": {
+      "title": "일회성 크레딧 · 분석 후 즉시 삭제",
+      "description": "무료 샘플 리포트로 먼저 체험하고 Apple 기본 일회성 크레딧으로 필요할 때만 결제하세요. 전체 엔진 장애 시 자동 환불되며 분석 직후 사진은 영구 삭제됩니다."
     }
   },
   "mission": {

@@ -1,10 +1,11 @@
 import { useI18n } from '../context/I18nContext'
-import { Search, FileText, ScanFace } from 'lucide-react'
+import { Search, FileCheck2, Sparkles, ShieldCheck } from 'lucide-react'
 
 const items = [
   { key: 'reverseSearch', icon: <Search size={40} /> },
-  { key: 'metadata', icon: <FileText size={40} /> },
-  { key: 'faceMatch', icon: <ScanFace size={40} /> },
+  { key: 'localPrecheck', icon: <FileCheck2 size={40} /> },
+  { key: 'publicFigureAlert', icon: <Sparkles size={40} /> },
+  { key: 'privacyCredits', icon: <ShieldCheck size={40} /> },
 ]
 
 export default function Technology() {

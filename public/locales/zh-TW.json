@@ -16,7 +16,7 @@
     "label": "深度反向圖片搜尋",
     "title": "",
     "subtitle": "",
-    "description": "反向追溯任何照片的來源和線上使用歷史。VerifyAI 搜尋多個引擎（Google 全球搜尋、Google Lens、Yandex、商用圖庫等），顯示圖片曾出現的位置，以及在網路上如何被重複使用。",
+    "description": "先在 iPhone 免費本機預檢 EXIF 與 C2PA 來源憑證，再同步透過 5 大公開來源（Google Cloud Vision、Google Lens、Bing、Yandex、Shutterstock）反向搜圖，查清照片是否遭盜用或出自商用圖庫。內建免費範例報告，按次購買無訂閱。",
     "ctaButton": "立即免費下載",
     "ctaSecondary": "了解驗證流程"
   },
@@ -56,30 +56,34 @@
     },
     "step2": {
       "number": "02",
-      "title": "分享至 VerifyAI",
-      "description": "可直接從平台長按照片或手機相簿上傳至 VerifyAI 應用"
+      "title": "本機免費預檢並啟動搜尋",
+      "description": "從相簿選圖或直接分享至 VerifyAI，先免費檢查 EXIF／C2PA 與一鍵裁切黑邊，再視需要啟動 5 來源深查"
     },
     "step3": {
       "number": "03",
-      "title": "獲得驗證報告",
-      "description": "取得完整分析與搜索照片來源"
+      "title": "取得透明來源與公眾人物報告",
+      "description": "區分完全吻合與視覺相似，附上原始網頁連結自行查證，命中公眾人物或商用圖庫立即置頂提醒"
     }
   },
   "technology": {
-    "label": "強大技術",
-    "title": "核心引擎",
-    "description": "精準技術，確保最高準確度",
+    "label": "v2.1.0 核心能力",
+    "title": "專為查明照片來源打造",
+    "description": "結合免費本機檢驗與 5 大公開搜尋來源，全程零人臉辨識、閱後即焚",
     "reverseSearch": {
-      "title": "反向圖片搜索",
-      "description": "結合多個搜尋引擎提供全面覆蓋，追蹤照片來源與使用歷史，檢查社群媒體圖片是否為盜用"
+      "title": "5 大公開來源反向搜圖",
+      "description": "同步查詢 Google Cloud Vision、Google Lens、Bing 反向圖片搜尋、Yandex Images 與 Shutterstock 商用圖庫，完整追蹤照片在公開網路的出現紀錄。"
     },
-    "metadata": {
-      "title": "元數據分析",
-      "description": "檢查照片修改與來源資訊"
+    "localPrecheck": {
+      "title": "免費本機預檢（EXIF / C2PA）",
+      "description": "不用上傳照片、不扣點數，直接在 iPhone 本機檢查拍攝資訊、修圖痕跡、C2PA 數位來源憑證，並提供一鍵裁切截圖黑邊提升搜圖準確率。"
     },
-    "faceMatch": {
-      "title": "人臉比對",
-      "description": "多角度驗證身分一致性"
+    "publicFigureAlert": {
+      "title": "公眾人物與圖庫置頂提醒",
+      "description": "當公開網頁比對命中知名人物、網紅或商用圖庫素材時，第一時間在報告頂部醒目提醒——僅分析公開網頁文字脈絡，絕不進行私人人臉辨識。"
+    },
+    "privacyCredits": {
+      "title": "一次購點無訂閱・閱後即焚",
+      "description": "內建免費完整範例報告先體驗；透過 Apple 原生一次性點數按次購買，全引擎異常自動退點，且上傳照片在分析完成後立即永久刪除。"
     }
   },
   "mission": {
