@@ -15,13 +15,11 @@ const DATA = {
     engines: 5,
     sources: [
       "Google Cloud Vision Web Detection",
-      "Google Lens (with automatic backup failover)",
+      "Google Lens",
       "Bing Reverse Image Search",
       "Yandex Images",
-      "Shutterstock Commercial Stock Check",
-      "On-Device C2PA Content Credentials & EXIF"
+      "Shutterstock Commercial Stock Check"
     ],
-    duration_per_search_seconds: "5-12",
     refund_policy: "Automatic credit refund if all core search engines fail due to upstream outage."
   },
   iap_skus: [
@@ -48,6 +46,7 @@ const DATA = {
     }
   ],
   currency: "USD",
+  price_note: "USD reference prices only. Check the current price for your App Store region in the app.",
   platform: "iOS App Store"
 };
 
