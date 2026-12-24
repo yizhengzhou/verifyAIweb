@@ -198,7 +198,7 @@
   },
   "footer": {
     "brandTitle": "VerifyAI",
-    "brandDescription": "多引擎反向圖片搜尋，跨 Google、Yandex、Lens、Shutterstock 四大引擎。",
+    "brandDescription": "多引擎反向圖片搜尋，跨 Google Vision、Google Lens、Bing、Yandex、Shutterstock 五個來源。",
     "product": {
       "title": "產品",
       "features": "功能特色",

@@ -198,7 +198,7 @@
   },
   "footer": {
     "brandTitle": "VerifyAI",
-    "brandDescription": "Multi-engine reverse image search across Google, Yandex, Lens, and Shutterstock.",
+    "brandDescription": "Multi-engine reverse image search across Google Vision, Google Lens, Bing, Yandex, and Shutterstock.",
     "product": {
       "title": "Product",
       "features": "Features",
