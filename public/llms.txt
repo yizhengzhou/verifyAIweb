@@ -2,6 +2,13 @@
 
 > VerifyAI is an iPhone reverse image search app for checking profile pictures, tracing image sources, and reviewing visual evidence before making an online trust decision.
 
+## VerifyAI 2.1 for iPhone
+
+- The free on-device pre-check reads available EXIF and C2PA information. Sample reports are also free.
+- Full reverse image searches use one-time Apple in-app purchases for 1, 3, or 10 analyses. There is no auto-renewal.
+- Search sources are Google Cloud Vision, Google Lens, Bing, Yandex, and Shutterstock. The report separates exact matches from visual similarities. A search with no matches cannot establish identity or safety.
+- A full search requires consent before uploading the selected image. See the [privacy policy](https://verifyai.fork.work/privacy) and [purchase details](https://verifyai.fork.work/api/pricing).
+
 ## Product
 
 - [2026-08-01 網戀女友竟是詐騙劇本單身男險被騙光畢生積蓄](https://verifyai.fork.work/blog/zh/daily/2026-08-01-udn.html): 根據 UDN 報導，一名單身男子在網路上交友，與對方建立起深厚感情。但這場戀愛其實是詐騙集團設計的劇本，對方利用網戀關係誘導他轉帳，讓他差點失去了畢生的積蓄。

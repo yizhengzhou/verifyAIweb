@@ -154,7 +154,7 @@
     "items": [
       {
         "question": "Will my uploaded photos be stored?",
-        "answer": "No. Photos are only temporarily processed during the search and are deleted upon completion. They are never used to train models or shared with third parties."
+        "answer": "Local pre-checks stay on your iPhone. After you consent to a full search, VerifyAI sends the selected image or a short-lived link to the search providers described in the privacy policy."
       },
       {
         "question": "How much does VerifyAI cost?",
@@ -198,7 +198,7 @@
   },
   "footer": {
     "brandTitle": "VerifyAI",
-    "brandDescription": "Multi-engine reverse image search across Google, Yandex, Lens, and Shutterstock.",
+    "brandDescription": "Multi-engine reverse image search across Google Vision, Google Lens, Bing, Yandex, and Shutterstock.",
     "product": {
       "title": "Product",
       "features": "Features",
@@ -287,14 +287,14 @@
       {
         "title": "One-Time Credit Purchases (No Subscriptions)",
         "paragraphs": [
-          "On-device pre-checks and the built-in sample report are free. Deep 5-source reverse image searches require one-time consumable analysis credits purchased through the Apple App Store (StoreKit 2). VerifyAI does not use auto-renewing subscriptions.",
-          "One credit is deducted only when an analysis completes. If all search sources fail due to a service outage, your credit is automatically refunded. All billing and refund requests are processed by Apple in accordance with Apple App Store terms."
+          "Full searches require one-time Apple in-app purchases. The on-device pre-check and sample reports are free.",
+          "Apple processes one-time purchases for 1, 3, or 10 full searches. There is no automatic renewal. The app shows the current price for your App Store region. If all search sources fail due to a technical outage, VerifyAI returns the analysis credit. Requests to refund money are handled by Apple."
         ]
       },
       {
         "title": "User Content",
         "paragraphs": [
-          "Photos you select for analysis are processed strictly on a use-and-discard basis and deleted immediately after analysis completes or fails. We do not store, archive, or claim ownership over your photos.",
+          "Local pre-checks stay on your iPhone. After you consent to a full search, VerifyAI sends the selected image or a short-lived link to the search providers described in the privacy policy. You retain ownership of your photos.",
           "You represent that you have the lawful right to submit any image you analyze and that your use does not infringe third-party rights."
         ]
       },
@@ -335,7 +335,7 @@
   },
   "privacyPolicy": {
     "pageTitle": "Privacy Policy",
-    "metaDescription": "VerifyAI Privacy Policy — How we protect your photos with use-and-discard processing, native Apple StoreKit 2 purchases, and zero facial recognition.",
+    "metaDescription": "How VerifyAI handles on-device pre-checks, temporary images, search providers, and Apple in-app purchases.",
     "title": "Privacy Policy",
     "lastUpdated": "Last Updated: December 8, 2026",
     "backToHome": "Back to Home",
@@ -364,7 +364,7 @@
       {
         "title": "How We Use Your Information",
         "items": [
-          "Photos: Solely to perform public-web reverse image search after your explicit in-app consent. VerifyAI does not perform facial recognition and does not identify private individuals. Temporary image data is deleted immediately after analysis.",
+          "Photos: With your in-app consent, we process the selected image to find online and stock-photo matches. The report provides image-source evidence. VerifyAI does not perform facial recognition.",
           "Anonymous User ID and Purchases: To verify your one-time consumable transactions with Apple, maintain your paid analysis credit balance, and automatically refund a credit if all search engines fail.",
           "Operational Diagnostics: To monitor search reliability and fix technical issues without advertising tracking or cross-app profiling."
         ]
@@ -376,7 +376,7 @@
         ],
         "items": [
           "Apple (StoreKit 2 & App Store Server API): Processes all one-time consumable in-app purchases and verifies transaction authenticity directly with Apple. We never see your payment card details and do not use third-party billing intermediaries.",
-          "Private Temporary Image Relay (Cloudflare Workers & KV): During analysis, your resized JPEG is stored briefly in private Cloudflare KV behind a single-use, high-entropy random URL (hard 5-minute TTL, marked noindex) so reverse image search engines can inspect it. Our Worker deletes the object immediately upon completion or error. We do not use public image hosts.",
+          "Temporary image relay (Cloudflare Workers and KV): Search providers can retrieve a resized JPEG using an expiring random URL. Access expires after at most five minutes. VerifyAI attempts to delete its relay copy after completion or failure.",
           "Google Cloud Vision API: Used solely for public-web image matching (no facial recognition or identity profiling).",
           "SerpAPI & Pay-As-You-Go Backup Search Providers (e.g., DataForSEO / Serpent API): Used to query Google Lens, Bing Reverse Image Search, and Yandex Images.",
           "Shutterstock API: Used to check whether an image appears in commercial stock photo libraries.",
@@ -384,10 +384,10 @@
         ]
       },
       {
-        "title": "Data Retention and Deletion (Use-and-Discard)",
+        "title": "Data Retention and Deletion",
         "paragraphs": [
-          "VerifyAI operates on a strict \"use-and-discard\" principle. The photo you submit is held temporarily only for the few seconds required to complete your search task. Immediately upon completion or error, the temporary image data is permanently deleted (with an automatic 5-minute hard expiration fail-safe). We never archive, gallery-store, or back up your uploaded photos.",
-          "Anonymous user IDs and verified consumable transaction records are retained only as needed to maintain your credit balance, support purchase restoration, and prevent duplicate redemptions."
+          "VerifyAI temporarily holds a resized image in its Cloudflare relay, which uses a random URL that expires after at most five minutes. VerifyAI attempts to delete the relay copy when a search finishes or fails. External search providers process the image or temporary link under their own data handling policies.",
+          "VerifyAI retains anonymous identifiers and verified transactions as needed to maintain balances, reconcile purchases, prevent duplicate credits and provide support. Contact support for help with a missing balance after changing devices or reinstalling."
         ]
       },
       {

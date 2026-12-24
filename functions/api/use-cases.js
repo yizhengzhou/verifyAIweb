@@ -1,15 +1,7 @@
-/**
- * GET /api/use-cases
- * Concrete scenarios with sample VerifyAI usage and likely output.
- *
- * Aligned to PRODUCT_FACTS.md (ad-hub repo): VerifyAI accepts ONLY photos containing
- * a human face, and only finds copies that are exact (or lightly cropped) matches.
- * Out of scope: product photos, news photos without faces, identity recognition,
- * heavy edits / generated images.
- */
+/** GET /api/use-cases — Examples of photo-source checks in VerifyAI 2.1. */
 
 const DATA = {
-  scope_note: "VerifyAI 僅處理含人臉的照片，比對該張照片在網路上是否有相同副本。不接受商品 / 風景 / 寵物等無人臉照片，也不做身分辨識或『找這個人是誰』。",
+  scope_note: "VerifyAI 搜尋同一張或視覺相似的照片，提供可核對的來源線索。結果無法證明身分或帳號真偽。",
   cases: [
     {
       id: "catfishing",
@@ -17,7 +9,7 @@ const DATA = {
       title_en: "Romance scam detection",
       situation: "對象在交友軟體 / LINE 認識，從未見過面，傳了幾張自拍給你",
       verifyai_action: "上傳對方傳來的自拍",
-      likely_outcome: "若該照片在網路上有多筆其他出現位置（特別是社群 profile 或商業圖庫），高機率是被盜用",
+      likely_outcome: "若該照片在網路上有多筆其他出現位置（特別是社群 profile 或商業圖庫），值得打開來源頁面核對使用脈絡",
       audience: "戀愛詐騙風險群、家屬"
     },
     {
@@ -25,8 +17,8 @@ const DATA = {
       title_zh: "家屬代查保護長輩",
       title_en: "Family-led elder protection",
       situation: "家中長輩在 LINE 收到陌生人訊息與人像照片",
-      verifyai_action: "晚輩拿過長輩的手機，把對方傳來的照片丟進 VerifyAI",
-      likely_outcome: "若該人像出現在多個交友 profile 或國外網紅頁面，可作為跟長輩溝通該對象不真實的依據",
+      verifyai_action: "經長輩同意，陪長輩用 VerifyAI 查照片來源",
+      likely_outcome: "若該人像出現在多個交友 profile 或國外網紅頁面，可與長輩一起比較來源與說法",
       audience: "中老年人家屬"
     },
     {
@@ -42,7 +34,7 @@ const DATA = {
       id: "professional_meetup",
       title_zh: "面對面前查驗對方",
       title_en: "Pre-meeting professional verification",
-      situation: "求職面試、商業合作前，想先確認對方 LinkedIn / 名片上的大頭照是真人",
+      situation: "求職面試、商業合作前，想先核對對方 LinkedIn 或名片上的頭像出處",
       verifyai_action: "上傳對方公開的大頭照",
       likely_outcome: "若該照片實際是 stock 圖庫或他人社群頭像，可重新評估該機會",
       audience: "求職者、業務、自由工作者"
@@ -52,18 +44,15 @@ const DATA = {
       title_zh: "媒體報導前查驗受訪者照片",
       title_en: "Pre-publication subject verification",
       situation: "記者準備報導前，想確認受訪者提供的個人照不是借來的",
-      verifyai_action: "上傳受訪者個人照（含人臉）",
+      verifyai_action: "上傳受訪者個人照",
       likely_outcome: "若該照片已大量散布在其他人物相關頁面，需進一步查證身分",
       audience: "媒體工作者、編輯"
     }
   ],
   out_of_scope: [
-    "商品 / 賣家照（無人臉）",
-    "新聞配圖（無人臉的事件照、戰場照、地震照）",
-    "風景 / 寵物 / 食物照",
-    "找出某人所有照片或身分（這不是 VerifyAI 的功能）",
-    "AI 生成圖判定（VerifyAI 有附帶 AI 識別訊號但 false positive 約 21%，不參與風險判定）",
-    "大幅裁切或重後製的照片（找不到原圖）"
+    "辨識照片裡的人是誰，或搜尋同一個人在不同照片中的身分",
+    "單靠圖片判定帳號是否安全、照片真偽或是否由 AI 生成",
+    "保證找出照片的所有出現位置"
   ]
 };
 

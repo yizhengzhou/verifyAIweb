@@ -9,7 +9,6 @@ const path = require('path');
 
 const BASE_URL = 'https://verifyai.fork.work';
 const PUBLIC_DIR = path.join(__dirname, '..', 'public');
-const TODAY = new Date().toISOString().split('T')[0];
 
 /** Priority and changefreq rules per path pattern */
 const RULES = [
@@ -28,8 +27,6 @@ const RULES = [
   { test: /^terms\.html$/,          freq: 'yearly',   pri: '0.4' },
   // AI files
   { test: /^llms/,                   freq: 'monthly',  pri: '0.6' },
-  // Ads / landing pages
-  { test: /^ads\//,                  freq: 'monthly',  pri: '0.5' },
 ];
 
 /** Pick the first matching rule, or default */
@@ -63,6 +60,9 @@ function collect() {
           urls.push({ loc: BASE_URL + '/', rel: 'index.html' });
           continue;
         }
+        const html = fs.readFileSync(full, 'utf8');
+        if (/<meta\b[^>]*name=["']robots["'][^>]*content=["'][^"']*\bnoindex\b/i.test(html)) continue;
+        const lastmod = html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})/i)?.[1];
         // Convert to URL path
         let urlPath;
         if (e.name === 'index.html') {
@@ -72,12 +72,15 @@ function collect() {
           // other.html → /other
           urlPath = '/' + rel.replace(/\.html$/, '');
         }
-        urls.push({ loc: BASE_URL + urlPath, rel });
+        urls.push({ loc: BASE_URL + urlPath, rel, lastmod });
       }
     }
   }
 
   walk(PUBLIC_DIR, '');
+  for (const [url, rel] of [['/', 'index.html'], ['/privacy', 'privacy.html'], ['/terms', 'terms.html']]) {
+    if (!urls.some(page => page.loc === BASE_URL + url)) urls.push({ loc: BASE_URL + url, rel });
+  }
   return urls;
 }
 
@@ -88,8 +91,7 @@ function generate() {
   const entries = pages.map(p => {
     const rule = classify(p.rel);
     return `  <url>
-    <loc>${esc(p.loc)}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <loc>${esc(p.loc)}</loc>${p.lastmod ? '\n    <lastmod>' + p.lastmod + '</lastmod>' : ''}
     <changefreq>${rule.freq}</changefreq>
     <priority>${rule.pri}</priority>
   </url>`;
